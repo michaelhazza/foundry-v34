@@ -24,8 +24,8 @@
 | `agent-3-data-modeling-v22.md` | Agent 3 | Database schema & relationships | YES |
 | `agent-4-api-contract-v36.md` | Agent 4 | API contracts & service definitions | YES |
 | `agent-5-ui-specification-v33.md` | Agent 5 | UI/UX requirements & page inventory | YES |
-| `agent-6-implementation-orchestrator-v50.md` | Agent 6 | Implementation patterns & templates | YES |
-| `agent-7-qa-deployment-v46.md` | Agent 7 | Verification gates & deployment config | YES |
+| `agent-6-implementation-orchestrator-v51.md` | Agent 6 | Implementation patterns & templates | YES |
+| `agent-7-qa-deployment-v47.md` | Agent 7 | Verification gates & deployment config | YES |
 | `agent-8-code-review-v41.md` | Agent 8 | Quality audit patterns & auto-fix rules | YES |
 
 ### Build Instructions (1 file)
@@ -100,8 +100,8 @@ REQUIRED_FILES=(
   "agent-3-data-modeling-v22.md"
   "agent-4-api-contract-v36.md"
   "agent-5-ui-specification-v33.md"
-  "agent-6-implementation-orchestrator-v50.md"
-  "agent-7-qa-deployment-v46.md"
+  "agent-6-implementation-orchestrator-v51.md"
+  "agent-7-qa-deployment-v47.md"
   "agent-8-code-review-v41.md"
   "claude-code-master-build-prompt.md"
 )
@@ -188,10 +188,10 @@ done
 **Example - Agent 7 Update v45 → v46:**
 ```bash
 # 1. Rename file
-mv agent-7-qa-deployment-v46.md agent-7-qa-deployment-v46.md
+mv agent-7-qa-deployment-v47.md agent-7-qa-deployment-v47.md
 
 # 2. Update manifest
-sed -i 's/agent-7-qa-deployment-v46.md/agent-7-qa-deployment-v46.md/g' 00-STACK-MANIFEST.md
+sed -i 's/agent-7-qa-deployment-v47.md/agent-7-qa-deployment-v47.md/g' 00-STACK-MANIFEST.md
 
 # 3. Cross-references DO NOT change (still "Agent 7" everywhere)
 # No edits needed in other agent files!
